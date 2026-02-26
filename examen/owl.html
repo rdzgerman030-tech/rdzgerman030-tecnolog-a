@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Title</title>
+        <link rel="stylesheet" href="css/owl.carousel.min.css" />
+        <link rel="stylesheet" href="css/owl.theme.default.min.css" />
+        <script
+            src="https://code.jquery.com/jquery-3.7.1.min.js"
+            integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+            crossorigin="anonymous"></script>
+        <script src="jquery.min.js"></script>
+        <script src="js/owl.carousel.min.js"></script>
+    </head>
+    <body>
+        <div class="owl-carousel owl-theme">
+            <img src="img/foto1.jpg" alt="icono">
+            <img src="img/foto2.jpg" alt="icono">
+            <img src="img/foto3.jpg" alt="icono">
+            <img src="img/foto4.jpg" alt="icono">
+            <img src="img/foto5.jpg" alt="icono">
+
+        </div>
+
+        <script>
+            $(".owl-carousel").owlCarousel({
+                loop: true,
+                margin: 10,
+                nav: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 3
+                    },
+                    1000: {
+                        items: 5
+                    }
+                }
+            });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sobre Mi - Jonathan Lifschitz</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* ===== HEADER ===== */
+header{
+    width:100%;
+    padding:20px 60px;
+    background:#ffffff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+header a{
+    text-decoration:none;
+    color:#000;
+    font-weight:600;
+}
+
+/* ===== CONTENIDO ===== */
+.container{
+    max-width:1100px;
+    margin:80px auto;
+    display:flex;
+    align-items:center;
+    gap:33px;
+    padding:20px;
+}
+
+/* IMAGEN */
+.profile-img{
+    flex:1;
+}
+
+.profile-img img{
+    width:65%;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* TEXTO */
+.profile-text{
+    flex:1;
+}
+
+.profile-text h1{
+    font-size:28px;
+    margin-bottom:4px;
+}
+
+.profile-text p{
+    font-size:21px;
+    line-height:1.7;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#5fa9dd;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#4a95c9;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .container{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">← Volver al Inicio</a>
+</header>
+
+<section class="container">
+
+    <div class="profile-img">
+        <!-- AQUI COLOCA TU IMAGEN -->
+        <img src="img/yo.jpg" alt="german">
+    </div>
+
+    <div class="profile-text">
+        <h1>Sobre Mí</h1>
+        <p>
+            Soy Diseñador y Desarrollador Web especializado en crear 
+            experiencias digitales modernas, funcionales y orientadas 
+            a resultados. Me enfoco en combinar diseño atractivo con 
+            estrategias que convierten visitantes en clientes.
+        </p>
+
+        <p>
+            Trabajo con marcas, emprendedores y empresas que buscan 
+            una presencia profesional en internet y desean destacar 
+            frente a su competencia.
+        </p>
+
+        <a href="contacto.html" class="btn">Trabajemos juntos</a>
+    </div>
+
+</section>
+
+</body>
+</html>

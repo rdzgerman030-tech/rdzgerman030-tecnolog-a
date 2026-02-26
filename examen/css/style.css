@@ -1,0 +1,52 @@
+.cards{
+display: flexbox
+}
+
+.social-fixed{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    display:flex;
+    gap:15px;
+    z-index:9999;
+}
+
+.social-btn{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    color:#fff;
+    text-decoration:none;
+    transition:0.3s ease;
+}
+
+/* Colores y glow */
+.facebook{
+    background:#1877f2;
+    box-shadow:0 0 20px #1877f2;
+}
+
+.instagram{
+    background:#e1306c;
+    box-shadow:0 0 20px #e1306c;
+}
+
+.youtube{
+    background:#ff0000;
+    box-shadow:0 0 20px #ff0000;
+}
+
+.whatsapp{
+    background:#25d366;
+    box-shadow:0 0 20px #25d366;
+}
+
+/* Hover */
+.social-btn:hover{
+    transform:scale(1.15);
+    box-shadow:0 0 35px currentColor;
+}

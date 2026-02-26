@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Card Example</title>
+<style>
+body{
+font-family: Arial, Helvetica, sans-serif;
+background:#f3f4f6;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+.card{
+width:300px;
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+transition:transform .3s;
+}
+.card:hover{
+transform:translateY(-8px);
+}
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.cards-content{
+style="margin: 10px
+padding:20px;
+}
+    .cards{
+display: flex
+}
+
+.card-content{
+padding:20px;
+}
+.card h2{
+margin:0 0 10px;
+}
+.card p{
+color:#555;
+font-size:14px;
+}
+.card button{
+margin-top:15px;
+padding:10px 15px;
+border:none;
+border-radius:10px;
+background:#2563eb;
+color:white;
+cursor:pointer;
+transition:background .3s;
+}
+.card button:hover{
+background:#1e40af;
+}
+</style>
+</head>
+<body>
+<div class="card">
+<img src="https://picsum.photos/400/200" alt="Imagen ejemplo">
+<div class="card-content">
+<h2>Título Card</h2>
+<p>Este es un ejemplo de card creada con HTML y CSS. Puedes modificar colores, tamaño e información.</p>
+<button>Ver más</button>
+</div>
+</div>
+</body>
+</html>
+
+
+
+<div class="card">
+<img src="https://picsum.photos/400/200" alt="Imagen ejemplo">
+<div class="card-content">
+<h2>Título Card</h2>
+<p>Puedes modificar colores, tamaño e información.</p>
+<button>Ver más</button>
+</div>
+</div>
+</body>
+</html>

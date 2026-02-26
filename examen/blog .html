@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header 
+  padding: 60px 20px;
+  text-align: center;
+  color: white;
+ 
+}
+
+header h1 {
+  font-size: 3rem;
+  letter-spacing: 2px;
+}
+
+.trabajo {
+  width: 100%;
+}
+
+iframe {
+  width: 100%;
+  border: none;
+  
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>Mis Proyectos</h1>
+</header>
+
+<section class="trabajo">
+  <iframe src="sobre-mi.html" onload="resizeIframe(this)"></iframe>
+</section>
+
+<section class="trabajo">
+  <iframe src="servicios.html" onload="resizeIframe(this)"></iframe>
+</section>
+
+<section class="trabajo">
+  <iframe src="owl.html" onload="resizeIframe(this)"></iframe>
+</section>
+
+<section class="trabajo">
+  <iframe src="por%20que%20trabajar%20conmigo%20.html" onload="resizeIframe(this)"></iframe>
+</section>
+
+<script>
+function resizeIframe(iframe) {
+  iframe.style.height = iframe.contentWindow.document.body.scrollHeight + 'px';
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Servicios</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f6f9;
+      text-align: center;
+    }
+
+    /* LOGO */
+    .logo {
+      margin: 20px;
+      font-size: 28px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    h1 {
+      margin-top: 10px;
+      font-size: 40px;
+      color: #333;
+    }
+
+    /* GRID */
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* CARDS */
+    .card {
+      border-radius: 15px;
+      padding: 70px;
+      color: white;
+      text-align: left;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      transition: 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .blue {
+      background: linear-gradient(135deg, #5f72bd, #9b23ea);
+    }
+
+    .lightblue {
+      background: linear-gradient(135deg, #36d1dc, #5b86e5);
+    }
+
+    .card h2 {
+      margin-top: 0;
+    }
+
+    .card p {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+
+
+    .icon img {
+      width: 85px;
+      height: 85px;
+    }
+
+    .icon.active {
+      transform: scale(1.5);
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LOGO -->
+  <div class="logo" onclick="irAPagina()">
+    
+  </div>
+
+  <h1>Servicios</h1>
+
+  <div class="container">
+
+    <div class="card blue">
+      <h2>Diseño Web</h2>
+      <p>Páginas web atractivas y funcionales con el objetivo de satisfacer todas tus expectativas.</p>
+      <div class="icon" onclick="agrandarIcono(this)">
+        <img src="img/monitor.png" alt="icono">
+      </div>
+    </div>
+
+    <div class="card lightblue">
+      <h2>Responsive Design</h2>
+      <p>Tu sitio web se verá perfecto en celulares, tablets y computadoras.</p>
+      <div class="icon" onclick="agrandarIcono(this)">
+        <img src="img/mobile.png" alt="icono">
+      </div>
+    </div>
+
+    <div class="card blue">
+      <h2>SEO</h2>
+      <p>Optimización para motores de búsqueda y mejor posicionamiento en Google.</p>
+      <div class="icon" onclick="agrandarIcono(this)">
+        <img src="img/seo.png" alt="icono">
+      </div>
+    </div>
+
+    <div class="card lightblue">
+      <h2>Autoadministrable</h2>
+      <p>Gestiona tu contenido fácilmente desde cualquier lugar.</p>
+      <div class="icon" onclick="agrandarIcono(this)">
+        <img src="img/wordpress.png" alt="icono">
+      </div>
+    </div>
+
+    <div class="card blue">
+      <h2>Mantenimiento</h2>
+      <p>Actualizaciones y soporte cuando lo necesites.</p>
+      <div class="icon" onclick="agrandarIcono(this)">
+        <img src="img/mante.png" alt="icono">
+      </div>
+    </div>
+
+    <div class="card lightblue">
+      <h2>Marketing Digital</h2>
+      <p>Publicidad y análisis para hacer crecer tu negocio online.</p>
+        
+      <div class="icon" onclick="agrandarIcono(this)">
+      <img src="img/marketing.png" alt="icono">
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function agrandarIcono(elemento) {
+      elemento.classList.toggle("active");
+    }
+
+    function irAPagina() {
+      window.location.href = "otro.html"; // Cambia por tu ruta
+    }
+  </script>
+
+</body>
+</html>
